@@ -1,0 +1,29 @@
+{
+  "name": "solana-agent-guardrails-skill",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pre-flight safety layer for AI agents signing Solana transactions — decimal/magnitude sanity checks, spend limits, simulation, and Squads dual-key architecture.",
+  "license": "MIT",
+  "author": "Slymanee",
+  "keywords": [
+    "solana",
+    "ai-agent",
+    "wallet-security",
+    "squads",
+    "guardrails",
+    "spl-token",
+    "claude-skill"
+  ],
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "smoke-test": "tsx lib/smoke-test.ts"
+  },
+  "devDependencies": {
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "@types/node": "^26.0.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
